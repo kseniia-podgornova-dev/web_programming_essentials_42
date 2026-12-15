@@ -5,15 +5,35 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Document</title>
         <style>
-            
+            .table
+            {
+                /* display: flex; */
+                width: 100%;
+                height: 10vh;
+                border-collapse: collapse;
+                align-items: center;
+                justify-content: center;
+            }
+            .table .td_left
+            {
+                border: 1px solid black;
+                background-color: rgb(251, 195, 203);
+                padding: 10px;
+            }
+            .table .td_right
+            {
+                border: 1px solid black;
+                background-color: rgb(201, 246, 201);
+                padding: 10px;
+            }
         </style>
     </head>
     <body>
-        <table>
+        <table class="table">
             <tr>
-                <td class="">da</td>
-                <td>da</td>
+                <td class="td_left">Pink</td>
+                <td class="td_right">Green</td>
             </tr>
         </table>
     </body>
-</html>?
+</html>

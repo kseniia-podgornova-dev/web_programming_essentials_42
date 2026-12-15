@@ -1,0 +1,22 @@
+#!/bin/env bash
+
+count=0
+
+if ! [ "$1" ]; then
+	echo "no arguments supplied"
+	# break
+fi
+# 	for arg in "$@"; do
+# 		if [ $count -eq 3 ]; then
+# 		break
+# 		fi
+# 		echo "$arg"
+# 		count=$((count + 1))
+# 	done
+
+while [[ "$#" -gt 0 && $count -lt 4 ]]; do
+	echo $1
+	shift
+	count=$((count + 1))
+done
+

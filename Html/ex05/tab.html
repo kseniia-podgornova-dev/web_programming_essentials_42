@@ -5,26 +5,27 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Document</title>
         <style>
-            .table
-            {
-                /* display: flex; */
+            * {
+                /* box-sizing: border-box; */
+            }
+            html, body {
                 width: 100%;
+                height: 100%;
+                overflow: hidden;
+            }
+            .table {
+                width: 99vw;
                 height: 10vh;
                 border-collapse: collapse;
-                align-items: center;
-                justify-content: center;
+                table-layout: fixed;
             }
-            .table .td_left
-            {
+            .table .td_left {
                 border: 1px solid black;
                 background-color: rgb(251, 195, 203);
-                padding: 10px;
             }
-            .table .td_right
-            {
+            .table .td_right{
                 border: 1px solid black;
                 background-color: rgb(201, 246, 201);
-                padding: 10px;
             }
         </style>
     </head>

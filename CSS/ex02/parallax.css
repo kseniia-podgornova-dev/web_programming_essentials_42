@@ -1,0 +1,54 @@
+/* 1. Limpar margens da pagina e definir a fonte */
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Caveat', cursive;
+        color:antiquewhite
+}
+
+/* 2. Estilo comum para as sections */
+.section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:antiquewhite
+    padding: 20px;
+}
+
+/* 3.Caixa semi-transparente com o texto */
+.mensagem {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 25px 40 px;
+    border-radius: 40pxound-image: url('https://fi.ort.edu.uy/innovaportal/file/172851/1/debugging.png');
+    background-size: cover;
+    background-position: center;
+    background-attac
+    max-width: 600px;
+}
+
+/* 4. Imagem de fundo 1 */
+.image-1 {
+    background-image: url('https://img.stablecog.com/insecure/1920w/aHR0cHM6Ly9iLnN0YWJsZWNvZy5jb20vMDY4ODhmYzMtYzFjZi00ODk4LTliY2EtYjYwZWRhZGM3MzgzLmpwZWc.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* 5. Bloco de meio */
+.block {
+    background-color: black;
+}
+
+.block .mensagem {
+    background-color: transparent;
+}
+
+.image-2 {
+    background-image: url('https://visualstudiomagazine.com/-/media/ECG/visualstudiomagazine/Images/introimages/ComputerBug.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}`

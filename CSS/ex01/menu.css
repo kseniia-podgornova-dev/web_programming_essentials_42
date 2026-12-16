@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Caveat', cursive;
+    color: rgb(252, 252, 252);
+    padding: 20px;
+    background-image: url('https://img.magnific.com/fotos-gratis/vista-superior-da-bacia-com-lentilhas-e-variedade-de-condimentos_1220-423.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    /* text-decoration: bold; */
+    font-style: italic;
+}
+.menu {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 1ch;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    margin: 0;Sandwiches
+}
+.inter-menu {
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+.li {
+    margin-bottom: 8px;
+    margin-left: 20px;
+    margin-top: 8px;
+}
+.welcome {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}

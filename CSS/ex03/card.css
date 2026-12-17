@@ -1,0 +1,55 @@
+body {
+    font-family: Verdana, sans-serif;
+    color: black;
+    padding: 20px;
+    text-align: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.profile-card {
+    border-collapse: collapse;
+    width: 50%;
+    border: 1px solid #ddd;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.profile-info {
+    font-size: 18px;
+}
+
+.profile-info2 {
+    font-size: 14px;
+    color: gray;
+}
+
+.profile-info3 {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.avatar {
+    width: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.socilal_icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.follow-button {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    width: 50%;
+    border: none;
+    /* border-radius: 5px; */
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}

@@ -7,7 +7,6 @@ body, html {
         color:antiquewhite
 }
 
-/* 2. Estilo comum para as sections */
 .section {
     height: 100vh;
     display: flex;
@@ -18,18 +17,16 @@ body, html {
     padding: 20px;
 }
 
-/* 3.Caixa semi-transparente com o texto */
 .mensagem {
     background-color: rgba(0, 0, 0, 0.7);
     padding: 25px 40 px;
     border-radius: 40pxound-image: url('https://fi.ort.edu.uy/innovaportal/file/172851/1/debugging.png');
     background-size: cover;
     background-position: center;
-    background-attac
+    background-attachment: fixed;
     max-width: 600px;
 }
 
-/* 4. Imagem de fundo 1 */
 .image-1 {
     background-image: url('https://img.stablecog.com/insecure/1920w/aHR0cHM6Ly9iLnN0YWJsZWNvZy5jb20vMDY4ODhmYzMtYzFjZi00ODk4LTliY2EtYjYwZWRhZGM3MzgzLmpwZWc.webp');
     background-size: cover;
@@ -37,7 +34,6 @@ body, html {
     background-attachment: fixed;
 }
 
-/* 5. Bloco de meio */
 .block {
     background-color: black;
 }
